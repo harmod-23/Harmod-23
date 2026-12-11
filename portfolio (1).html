@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Harmod Tamre – Web Designer in Addis Ababa</title>
+<meta name="claude:search" content="Personal portfolio of Harmod Tamre, a web designer and developer based in Addis Ababa, Ethiopia. Animated dark page with a rotating headline, sample projects, services, a live Addis Ababa clock, and contact buttons for Telegram, Instagram, TikTok and WhatsApp. Violet and sun-yellow colours.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Ethiopic:wght@400;600;800&family=Noto+Sans+Arabic:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#0e0e13;--ink:#f4f2ee;--mute:#a3a2ae;--card:#17171f;--edge:rgba(255,255,255,.12);--v:#8a6bff;--y:#ffd23f;
+--head:"Bricolage Grotesque","Noto Sans Ethiopic","Noto Sans Arabic",system-ui,sans-serif;--body:"DM Sans","Noto Sans Ethiopic","Noto Sans Arabic",system-ui,sans-serif;color-scheme:dark;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f3ec;--ink:#14131a;--mute:#5c5a66;--card:#fff;--edge:rgba(20,19,26,.14);--v:#5b3df0;--y:#f0b800;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f6f3ec;--ink:#14131a;--mute:#5c5a66;--card:#fff;--edge:rgba(20,19,26,.14);--v:#5b3df0;--y:#f0b800;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--body);overflow-x:hidden}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.05;letter-spacing:-.025em}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.bar{position:fixed;top:0;left:0;width:100%;height:3px;z-index:30;transform-origin:left;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--v),var(--y))}
+.fx{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,color-mix(in srgb,var(--v) 30%,transparent),transparent 65%);transform:translate(var(--mx,50vw),var(--my,30vh))}
+.blob{position:fixed;z-index:-1;border-radius:50%;filter:blur(90px);opacity:.28;pointer-events:none}
+.b1{width:420px;height:420px;background:var(--y);right:-140px;top:calc(60px - var(--sy,0)*.2px)}
+nav{position:sticky;top:0;z-index:20;padding-top:env(safe-area-inset-top,0px);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid var(--edge)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:800 20px var(--head);text-decoration:none}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;color:var(--mute);font-weight:500}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:99px;font-weight:600;text-decoration:none;border:1px solid var(--edge);background:var(--card);color:var(--ink);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.btn:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.go{background:var(--y);color:#1b1400;border-color:transparent}
+.hero{padding:84px 0 56px}
+.status{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border-radius:99px;border:1px solid var(--edge);background:var(--card);font-size:15px;color:var(--mute);margin-bottom:26px}
+.dot{width:10px;height:10px;border-radius:50%;background:#2fd37f;box-shadow:0 0 0 0 rgba(47,211,127,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 12px rgba(47,211,127,0)}100%{box-shadow:0 0 0 0 rgba(47,211,127,0)}}
+h1{font-size:clamp(42px,9vw,104px);font-weight:800;max-width:13ch}
+.rot{display:inline-block;color:var(--v);position:relative}
+.rot span{display:inline-block;animation:wd .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes wd{from{opacity:0;transform:translateY(.4em) rotateX(-60deg)}to{opacity:1;transform:none}}
+.hero p{max-width:50ch;color:var(--mute);font-size:20px;margin:26px 0 32px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.marq{overflow:hidden;border-block:1px solid var(--edge);padding:16px 0;margin:24px 0 0;background:var(--card)}
+.track{display:flex;gap:40px;width:max-content;animation:mq 28s linear infinite;font:700 26px var(--head);white-space:nowrap}
+.track b{color:var(--y);font-weight:800}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:80px 0}
+h2{font-size:clamp(32px,6vw,60px);font-weight:800;margin-bottom:14px}
+.sub{color:var(--mute);max-width:54ch;margin:0 0 36px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.work{background:var(--card);border:1px solid var(--edge);border-radius:26px;padding:18px;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out;transform-style:preserve-3d}
+.shot{height:230px;border-radius:16px;overflow:hidden;position:relative;background:linear-gradient(135deg,var(--a),var(--b))}
+.shot::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:rgba(0,0,0,.28)}
+.shot::after{content:"";position:absolute;left:12px;top:9px;width:8px;height:8px;border-radius:50%;background:#ff6b5f;box-shadow:14px 0 #ffd23f,28px 0 #2fd37f}
+.shot i{position:absolute;left:8%;top:22%;width:50%;height:14%;border-radius:8px;background:rgba(255,255,255,.9);animation:fl 5s ease-in-out infinite}
+.shot b{position:absolute;left:8%;top:44%;width:34%;height:8%;border-radius:6px;background:rgba(255,255,255,.5)}
+.shot u{position:absolute;right:7%;top:30%;width:30%;height:52%;border-radius:14px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);animation:fl 6s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.w1{--a:#5b3df0;--b:#1b1450}.w2{--a:#e2574c;--b:#7a1f19}.w3{--a:#0e9a76;--b:#06352a}.w4{--a:#ffb12b;--b:#9a4b00}
+.work h3{font-size:24px;margin:16px 0 4px}
+.work p{margin:0;color:var(--mute);font-size:16px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tags span{font-size:13px;border:1px solid var(--edge);border-radius:99px;padding:2px 12px;color:var(--mute)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--edge);border-radius:24px;padding:28px}
+.card i{font-style:normal;font-size:34px;display:block;margin-bottom:12px}
+.card h3{font-size:23px;margin-bottom:8px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:20px}
+.stat{padding:26px;border-radius:24px;background:linear-gradient(135deg,color-mix(in srgb,var(--v) 30%,var(--card)),var(--card));border:1px solid var(--edge)}
+.stat b{display:block;font:800 52px/1 var(--head)}
+.stat span{color:var(--mute)}
+.contact{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.soc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.soc a{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:22px;text-decoration:none;background:var(--card);border:1px solid var(--edge);transition:transform .2s,background .2s}
+.soc a:hover{transform:translateY(-4px) rotate(-1deg)}
+.soc a:focus-visible{outline:3px solid var(--y)}
+.soc em{font-style:normal;font-size:30px}
+.soc b{font:700 20px var(--head)}
+.soc span{color:var(--mute);font-size:15px}
+.soc .tg:hover{background:#229ed9;color:#fff}.soc .ig:hover{background:linear-gradient(135deg,#f9a03f,#d6249f,#5851db);color:#fff}
+.soc .tt:hover{background:#111;color:#fff}.soc .wa:hover{background:#25d366;color:#04200f}
+.soc a:hover span{color:inherit}
+.loc{padding:28px;border-radius:24px;border:1px solid var(--edge);background:var(--card);display:flex;flex-direction:column;justify-content:space-between;gap:20px;position:relative;overflow:hidden}
+.loc::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 20%,color-mix(in srgb,var(--y) 30%,transparent),transparent 55%)}
+.loc>*{position:relative}
+.clock{font:800 clamp(40px,7vw,60px)/1 var(--head)}
+.pin{display:inline-flex;gap:8px;align-items:center;font-weight:600}
+.flag{display:inline-flex;height:14px;width:24px;border-radius:3px;overflow:hidden;flex-direction:column}
+.flag i{flex:1}.flag i:nth-child(1){background:#2fa05a}.flag i:nth-child(2){background:#ffd23f}.flag i:nth-child(3){background:#e2433a}
+.big{padding:56px 28px;text-align:center;border-radius:32px;background:linear-gradient(135deg,var(--v),color-mix(in srgb,var(--v) 40%,#000));color:#fff;margin-top:20px}
+.big h2{margin-bottom:12px}
+.big .row{justify-content:center;margin-top:22px}
+footer{padding:30px 0 44px;text-align:center;color:var(--mute);font-size:15px}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.track,.dot,.shot i,.shot u,.rot span{animation:none}.fx{display:none}html{scroll-behavior:auto}.work{transition:none}.btn,.soc a{transition:none}}
+@media (hover:none){.fx{display:none}}
+@media (max-width:760px){.works,.contact{grid-template-columns:1fr}.links a:not(.btn){display:none}section{padding:56px 0}.hero{padding-top:48px}.shot{height:190px}}
+.logo{display:flex;align-items:center;gap:10px}.logo svg{width:38px;height:38px;flex:none}
+.hero .wrap{position:relative}
+.emblem{position:absolute;right:20px;top:56px;width:230px;height:230px}
+.emblem .ring{position:absolute;inset:0;width:100%;height:100%;fill:var(--ink);font:700 12.5px var(--head);letter-spacing:.12em;animation:spin 26s linear infinite}
+.emblem .mark{position:absolute;left:50px;top:50px;width:calc(100% - 100px);height:calc(100% - 100px);filter:drop-shadow(0 10px 24px color-mix(in srgb,var(--v) 55%,transparent))}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chips button{font:600 15px var(--body);color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:99px;padding:8px 18px;cursor:pointer}
+.chips button:focus-visible{outline:3px solid var(--y)}
+.chips .on{background:var(--y);color:#1b1400;border-color:transparent}
+.works{grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr))}
+.shot{height:200px}
+.l2 i{left:22%;width:56%;top:34%;height:16%}.l2 b{left:30%;width:40%;top:58%}.l2 u{display:none}
+.l3 u{left:8%;right:auto;top:30%;width:26%}.l3 i{left:42%;width:48%}.l3 b{left:42%;width:30%}
+.w5{--a:#0ea5e9;--b:#0b3a63}.w6{--a:#f97316;--b:#7c2d12}.w7{--a:#22c55e;--b:#14532d}.w8{--a:#ec4899;--b:#831843}
+.w9{--a:#64748b;--b:#0f172a}.w10{--a:#ef4444;--b:#450a0a}.w11{--a:#a855f7;--b:#3b0764}.w12{--a:#14b8a6;--b:#134e4a}
+.soc .fb:hover{background:#1877f2;color:#fff}.soc .gm:hover{background:#ea4335;color:#fff}
+.soc span{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){.emblem .ring{animation:none}}
+@media (max-width:760px){.emblem{position:relative;right:auto;top:auto;width:150px;height:150px;margin:0 0 22px}.emblem .mark{left:32px;top:32px;width:calc(100% - 64px);height:calc(100% - 64px)}}
+.tags{display:none}
+.lang{font:600 15px var(--body);color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:99px;padding:9px 12px;cursor:pointer}
+.lang:focus-visible{outline:3px solid var(--y)}
+.splash{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;align-items:center;justify-content:center;gap:20px;transition:opacity .6s,visibility .6s;cursor:pointer;animation:sp 0s 2.6s forwards}
+.splash.out{opacity:0;visibility:hidden}
+@keyframes sp{to{opacity:0;visibility:hidden}}
+.splash svg{width:84px;height:84px}
+.splash span{font:800 clamp(26px,6vw,44px) var(--head);letter-spacing:-.02em;opacity:0;transform:translateX(-14px);animation:nm .7s ease 1s forwards}
+@keyframes nm{to{opacity:1;transform:none}}
+.draw path{stroke-dasharray:70;stroke-dashoffset:70}
+.draw .pt{transform-box:fill-box;transform-origin:center;transform:scale(0)}
+.splash .draw path{animation:dr 1.1s ease .2s forwards}
+.splash .draw .pt{animation:pop .4s ease 1.2s forwards}
+.lbig.on .draw path{animation:dr 1.6s ease .3s forwards}
+.lbig.on .draw .pt{animation:pop .5s ease 1.7s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+@keyframes pop{to{transform:scale(1)}}
+.lgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center}
+.lbig{display:grid;place-items:center;padding:36px;border-radius:32px;border:1px solid var(--edge);background:var(--card);position:relative;overflow:hidden}
+.lbig::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--v) 30%,transparent),transparent 65%)}
+.lbig svg{position:relative;width:min(240px,70%);height:auto;filter:drop-shadow(0 18px 40px color-mix(in srgb,var(--v) 50%,transparent))}
+.lpts{display:grid;gap:14px}.lpts .card{padding:22px}.lpts h3{font-size:21px}
+[dir=rtl] .emblem{right:auto;left:20px}
+[dir=rtl] .shot::after{left:auto;right:12px;box-shadow:-14px 0 #ffd23f,-28px 0 #2fd37f}
+@media (prefers-reduced-motion:reduce){.splash{display:none}.draw path{stroke-dashoffset:0!important;animation:none!important}.draw .pt{transform:none!important;animation:none!important}}
+@media (max-width:760px){.lgrid{grid-template-columns:1fr}.lang{padding:8px 8px}}
+</style>
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true"><svg class="draw" viewBox="0 0 48 48"><defs><linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6bff"/><stop offset="1" stop-color="#ffd23f"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#lg3)"/><path d="M14 13v22M34 13v22M14 24h20" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/><circle class="pt" cx="34" cy="13" r="3.6" fill="#1b1400"/></svg><span>Harmod Tamre</span></div>
+<script>try{if(sessionStorage.getItem("sp"))document.getElementById("splash").remove();else sessionStorage.setItem("sp","1")}catch(e){}</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="logo" viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6bff"/><stop offset="1" stop-color="#ffd23f"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#lg)"/><path d="M14 13v22M34 13v22M14 24h20" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="34" cy="13" r="3.6" fill="#1b1400"/></symbol></defs></svg>
+<div class="bar"></div><div class="fx" id="fx"></div><div class="blob b1"></div>
+<nav><div class="wrap"><a class="logo" href="#"><svg aria-hidden="true"><use href="#logo"/></svg><span>Harmod Tamre</span></a>
+<div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a><select id="lang" class="lang" aria-label="Language"><option value="en">English</option><option value="am">አማርኛ</option><option value="fr">Français</option><option value="ar">العربية</option></select><a class="btn go" href="https://wa.me/251912439030">Hire me</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+ <div class="emblem" aria-hidden="true"><svg class="ring" viewBox="0 0 200 200"><defs><path id="rc" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text><textPath href="#rc">HARMOD TAMRE · WEB DESIGNER · ADDIS ABABA · </textPath></text></svg><svg class="mark"><use href="#logo"/></svg></div>
+ <div class="status"><span class="dot"></span>Available for new projects</div>
+ <h1>I build websites that bring you <span class="rot" id="rot"><span>customers</span></span></h1>
+ <p>I’m Harmod, a web designer and developer in Addis Ababa. I turn your idea into a fast, beautiful website that works on every phone.</p>
+ <div class="row">
+  <a class="btn go" href="https://t.me/robo_23">Message me on Telegram</a>
+  <a class="btn" href="#work">See my work</a>
+ </div>
+</div>
+<div class="marq" aria-hidden="true"><div class="track">
+ <span>Websites</span><b>✦</b><span>Online shops</span><b>✦</b><span>Portfolios</span><b>✦</b><span>Landing pages</span><b>✦</b><span>Booking sites</span><b>✦</b>
+ <span>Websites</span><b>✦</b><span>Online shops</span><b>✦</b><span>Portfolios</span><b>✦</b><span>Landing pages</span><b>✦</b><span>Booking sites</span><b>✦</b>
+</div></div></header>
+
+<main>
+<section id="logo"><div class="wrap">
+ <h2 class="rv">The story behind my logo</h2>
+ <p class="sub rv">Every part of it means something.</p>
+ <div class="lgrid">
+  <div class="lbig rv"><svg class="draw" viewBox="0 0 48 48" role="img" aria-label="Harmod Tamre logo"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6bff"/><stop offset="1" stop-color="#ffd23f"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#lg2)"/><path d="M14 13v22M34 13v22M14 24h20" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/><circle class="pt" cx="34" cy="13" r="3.6" fill="#1b1400"/></svg></div>
+  <div class="lpts">
+   <div class="card rv"><h3>H for Harmod</h3><p>A strong, simple letter that is easy to remember on any screen, from a phone to a billboard.</p></div>
+   <div class="card rv"><h3>The glowing gradient</h3><p>Violet for creativity and yellow for the Ethiopian sun. Together they show ideas turning into light.</p></div>
+   <div class="card rv"><h3>The dot</h3><p>The small dot is a pixel, the first point of every website. It is also a spark, the moment your idea begins.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <h2 class="rv">Selected work</h2>
+ <p class="sub rv">Sample projects across many kinds of business. Tap any to talk about something similar for you.</p>
+ <div class="chips" role="group" aria-label="Filter projects"><button class="on" data-c="all">All</button><button data-c="biz">Business</button><button data-c="shop">Shops</button><button data-c="book">Booking</button><button data-c="port">Portfolio</button></div>
+ <div class="works">
+  <a class="work rv" data-cat="biz" href="#contact" style="text-decoration:none"><div class="shot w1 "><i></i><b></b><u></u></div><h3>Home in Addis</h3><p>Rental website with an interactive 3D house tour for the diaspora.</p><div class="tags"><span>Real estate</span><span>3D</span></div></a>
+  <a class="work rv" data-cat="shop" href="#contact" style="text-decoration:none"><div class="shot w2 l2"><i></i><b></b><u></u></div><h3>Coffee Shop Online</h3><p>Online shop with orders by Telegram and cash on delivery.</p><div class="tags"><span>E-commerce</span><span>Mobile first</span></div></a>
+  <a class="work rv" data-cat="book" href="#contact" style="text-decoration:none"><div class="shot w3 l3"><i></i><b></b><u></u></div><h3>Clinic Booking</h3><p>Appointment booking site that patients can use in minutes.</p><div class="tags"><span>Booking</span><span>Health</span></div></a>
+  <a class="work rv" data-cat="port" href="#contact" style="text-decoration:none"><div class="shot w4 "><i></i><b></b><u></u></div><h3>Photographer Portfolio</h3><p>Full-screen gallery that makes the photos the star.</p><div class="tags"><span>Portfolio</span><span>Gallery</span></div></a>
+  <a class="work rv" data-cat="book" href="#contact" style="text-decoration:none"><div class="shot w5 l2"><i></i><b></b><u></u></div><h3>Lodge and Hotel Booking</h3><p>Rooms, prices, and instant booking for guests from abroad.</p><div class="tags"><span>Booking</span><span>Tourism</span></div></a>
+  <a class="work rv" data-cat="biz" href="#contact" style="text-decoration:none"><div class="shot w6 l3"><i></i><b></b><u></u></div><h3>Restaurant QR Menu</h3><p>Scan the code, see the menu, order from the table.</p><div class="tags"><span>Menu</span><span>QR code</span></div></a>
+  <a class="work rv" data-cat="biz" href="#contact" style="text-decoration:none"><div class="shot w7 "><i></i><b></b><u></u></div><h3>School Website</h3><p>News, admissions, and a parents’ portal in one place.</p><div class="tags"><span>Education</span><span>Portal</span></div></a>
+  <a class="work rv" data-cat="biz" href="#contact" style="text-decoration:none"><div class="shot w8 l2"><i></i><b></b><u></u></div><h3>Charity and NGO</h3><p>Tell the story, show the impact, and collect donations.</p><div class="tags"><span>Non-profit</span><span>Donations</span></div></a>
+  <a class="work rv" data-cat="biz" href="#contact" style="text-decoration:none"><div class="shot w9 l3"><i></i><b></b><u></u></div><h3>Law Firm</h3><p>A calm, trustworthy site that turns visitors into consultations.</p><div class="tags"><span>Professional</span><span>Leads</span></div></a>
+  <a class="work rv" data-cat="book" href="#contact" style="text-decoration:none"><div class="shot w10 "><i></i><b></b><u></u></div><h3>Gym and Fitness</h3><p>Class schedule, trainers, and online memberships.</p><div class="tags"><span>Fitness</span><span>Memberships</span></div></a>
+  <a class="work rv" data-cat="shop" href="#contact" style="text-decoration:none"><div class="shot w11 l2"><i></i><b></b><u></u></div><h3>Fashion Store</h3><p>Lookbook-style shop with fast checkout on mobile.</p><div class="tags"><span>Fashion</span><span>E-commerce</span></div></a>
+  <a class="work rv" data-cat="biz" href="#contact" style="text-decoration:none"><div class="shot w12 l3"><i></i><b></b><u></u></div><h3>Property Agency</h3><p>Search listings with photos, maps, and WhatsApp enquiry.</p><div class="tags"><span>Real estate</span><span>Listings</span></div></a>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2 class="rv">What I can build for you</h2>
+ <p class="sub rv">Clear prices, fast delivery, and a site you can be proud of.</p>
+ <div class="svc">
+  <div class="card rv"><i>🏢</i><h3>Business websites</h3><p>Show your services, location, and contact so customers find you and trust you.</p></div>
+  <div class="card rv"><i>🛍️</i><h3>Online shops</h3><p>Sell your products with simple ordering through Telegram or WhatsApp.</p></div>
+  <div class="card rv"><i>✨</i><h3>Personal portfolios</h3><p>A site like this one, so people can see your work and hire you.</p></div>
+  <div class="card rv"><i>📅</i><h3>Booking systems</h3><p>Let customers book rooms, tables, classes, or appointments online.</p></div>
+  <div class="card rv"><i>🍽️</i><h3>Restaurant and QR menus</h3><p>A mobile menu with photos, prices, and easy ordering.</p></div>
+  <div class="card rv"><i>🎓</i><h3>School and NGO sites</h3><p>News, programs, events, and donations in one simple place.</p></div>
+  <div class="card rv"><i>🏠</i><h3>Real estate with 3D tours</h3><p>Listings and interactive 3D house tours, made for buyers abroad.</p></div>
+  <div class="card rv"><i>🚀</i><h3>Landing pages</h3><p>One focused page to launch a product, event, or offer fast.</p></div>
+  <div class="card rv"><i>🎨</i><h3>Logo and branding</h3><p>A memorable logo, colors, and style that match your business.</p></div>
+  <div class="card rv"><i>📱</i><h3>Mobile-first redesign</h3><p>Give your old website a fresh, fast look that works on every phone.</p></div>
+  <div class="card rv"><i>⚡</i><h3>Speed and SEO</h3><p>Faster loading and better Google ranking so more people find you.</p></div>
+  <div class="card rv"><i>💬</i><h3>Telegram and WhatsApp ordering</h3><p>Turn chats into orders with ready-made buttons and forms.</p></div>
+ </div>
+ <div class="stats">
+  <div class="stat rv"><b data-to="10">0</b><span>Websites built</span></div>
+  <div class="stat rv"><b data-to="10">0</b><span>Happy clients</span></div>
+  <div class="stat rv"><b data-to="5">0</b><span>Years of experience</span></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2 class="rv">Let’s build yours</h2>
+ <p class="sub rv">Pick the app you use most. I reply fast.</p>
+ <div class="contact">
+  <div class="soc">
+   <a class="tg rv" href="https://t.me/robo_23"><em>✈️</em><b>Telegram</b><span>@robo_23</span></a>
+   <a class="tt rv" href="https://www.tiktok.com/@harmodtamre0"><em>🎵</em><b>TikTok</b><span>@harmodtamre0</span></a>
+   <a class="wa rv" href="https://wa.me/251912439030"><em>💬</em><b>WhatsApp</b><span>+251 912 439 030</span></a>
+   <a class="gm rv" href="mailto:harmod60@gmail.com"><em>✉️</em><b>Email</b><span>harmod60@gmail.com</span></a>
+  </div>
+  <div class="loc rv">
+   <span class="pin"><span class="flag"><i></i><i></i><i></i></span>Based in Addis Ababa, Ethiopia</span>
+   <div><div class="clock" id="clock">--:--</div><span style="color:var(--mute)">Local time (EAT, UTC+3)</span></div>
+   <span style="color:var(--mute)">Working with clients in Ethiopia and abroad.</span>
+  </div>
+ </div>
+ <div class="big rv"><h2>Have an idea? Let’s talk.</h2><p style="margin:0;opacity:.85">Send me a message today and get a free plan for your website.</p>
+  <div class="row"><a class="btn go" href="https://wa.me/251912439030">WhatsApp me</a><a class="btn" style="color:#14131a;background:#fff" href="tel:+251912439030">Call +251 912 439 030</a></div></div>
+</div></section>
+</main>
+<footer>© Harmod Tamre · Web designer in Addis Ababa</footer>
+
+<script>
+(function(){
+var root=document.documentElement,calm=matchMedia('(prefers-reduced-motion: reduce)').matches,tk=false;
+function upd(){tk=false;var m=Math.max(1,root.scrollHeight-innerHeight);root.style.setProperty('--p',Math.min(1,scrollY/m));if(!calm)root.style.setProperty('--sy',scrollY)}
+addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+/* counters */
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);var el=e.target,to=+el.dataset.to,t0=null;
+ if(calm){el.textContent=to+'+';return}
+ (function s(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(to*(1-Math.pow(1-k,3)))+(k===1?'+':'');if(k<1)requestAnimationFrame(s)})(performance.now())})},{threshold:.6});
+document.querySelectorAll('[data-to]').forEach(function(el){co.observe(el)});
+/* rotating word */
+var rot=document.getElementById('rot'),words=['customers','clients','orders','trust'],wi=0;
+if(!calm)setInterval(function(){var w=WORDS[lang];wi=(wi+1)%w.length;rot.innerHTML='<span>'+w[wi]+'</span>'},2200);
+/* cursor glow */
+var fx=document.getElementById('fx');
+if(!calm)addEventListener('pointermove',function(e){if(e.pointerType==='mouse'){fx.style.setProperty('--mx',e.clientX+'px');fx.style.setProperty('--my',e.clientY+'px')}},{passive:true});
+/* tilt */
+if(!calm&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.work').forEach(function(c){
+ c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',(x*10)+'deg');c.style.setProperty('--rx',(-y*10)+'deg')});
+ c.addEventListener('pointerleave',function(){c.style.setProperty('--ry','0deg');c.style.setProperty('--rx','0deg')})});
+/* languages */
+var ROWS=[
+["Work","ሥራዎች","Réalisations","أعمالي"],
+["Services","አገልግሎቶች","Services","الخدمات"],
+["Contact","ያግኙኝ","Contact","تواصل"],
+["Hire me","ቅጠሩኝ","Engagez-moi","وظّفني"],
+["Available for new projects","ለአዳዲስ ፕሮጀክቶች ዝግጁ ነኝ","Disponible pour de nouveaux projets","متاح لمشاريع جديدة"],
+["I build websites that bring you","ድር ጣቢያዎችን እሠራለሁ፤ ውጤታቸው፦","Je crée des sites qui vous apportent des","أبني مواقع تجلب لك"],
+["I’m Harmod, a web designer and developer in Addis Ababa. I turn your idea into a fast, beautiful website that works on every phone.","እኔ ሃርሞድ ነኝ፣ በአዲስ አበባ የምኖር የድር ጣቢያ ዲዛይነርና ገንቢ። ሀሳብዎን በሁሉም ስልክ ላይ የሚሠራ ፈጣንና ውብ ድር ጣቢያ አደርገዋለሁ።","Je suis Harmod, concepteur et développeur web à Addis-Abeba. Je transforme votre idée en un site rapide et élégant qui fonctionne sur tous les téléphones.","أنا هارمود، مصمم ومطوّر مواقع في أديس أبابا. أحوّل فكرتك إلى موقع سريع وجميل يعمل على كل الهواتف."],
+["Message me on Telegram","በቴሌግራም ያናግሩኝ","Écrivez-moi sur Telegram","راسلني على تيليجرام"],
+["See my work","ሥራዎቼን ይመልከቱ","Voir mes réalisations","شاهد أعمالي"],
+["Websites","ድር ጣቢያዎች","Sites web","مواقع"],
+["Online shops","ኦንላይን ሱቆች","Boutiques en ligne","متاجر إلكترونية"],
+["Portfolios","ፖርትፎሊዮዎች","Portfolios","معارض أعمال"],
+["Landing pages","ላንዲንግ ገጾች","Pages d’atterrissage","صفحات هبوط"],
+["Booking sites","የቀጠሮ ድር ጣቢያዎች","Sites de réservation","مواقع حجز"],
+["The story behind my logo","የሎጎዬ ታሪክ","L’histoire de mon logo","قصة شعاري"],
+["Every part of it means something.","እያንዳንዱ ክፍል ትርጉም አለው።","Chaque élément a un sens.","كل جزء منه له معنى."],
+["H for Harmod","H ለሃርሞድ","H comme Harmod","حرف H لهارمود"],
+["A strong, simple letter that is easy to remember on any screen, from a phone to a billboard.","ከስልክ እስከ ትልቅ ማስታወቂያ ሰሌዳ ድረስ በማንኛውም ስክሪን ላይ ለማስታወስ ቀላል የሆነ ጠንካራና ቀላል ፊደል።","Une lettre forte et simple, facile à retenir sur tous les écrans, du téléphone au panneau publicitaire.","حرف قوي وبسيط يسهل تذكّره على أي شاشة، من الهاتف إلى لوحة الإعلانات."],
+["The glowing gradient","የሚያበራው ቅልመት","Le dégradé lumineux","التدرّج المتوهّج"],
+["Violet for creativity and yellow for the Ethiopian sun. Together they show ideas turning into light.","ሐምራዊ ለፈጠራ፣ ቢጫ ለኢትዮጵያ ፀሐይ። አብረው ሀሳብ ወደ ብርሃን ሲቀየር ያሳያሉ።","Violet pour la créativité, jaune pour le soleil éthiopien. Ensemble, ils montrent une idée qui devient lumière.","البنفسجي للإبداع والأصفر لشمس إثيوبيا. معاً يُظهران الفكرة وهي تتحول إلى ضوء."],
+["The dot","ነጥቡ","Le point","النقطة"],
+["The small dot is a pixel, the first point of every website. It is also a spark, the moment your idea begins.","ትንሿ ነጥብ ፒክስል ናት፤ የእያንዳንዱ ድር ጣቢያ የመጀመሪያ ነጥብ። ደግሞ ብልጭታ ናት፤ የእርስዎ ሀሳብ የሚጀምርበት ቅጽበት።","Le petit point est un pixel, le premier point de tout site web. C’est aussi une étincelle, le moment où votre idée commence.","النقطة الصغيرة هي بكسل، أول نقطة في كل موقع. وهي أيضاً شرارة، لحظة بداية فكرتك."],
+["Selected work","የተመረጡ ሥራዎች","Projets sélectionnés","أعمال مختارة"],
+["Sample projects across many kinds of business. Tap any to talk about something similar for you.","በተለያዩ የንግድ ዓይነቶች የተሠሩ የናሙና ፕሮጀክቶች። ለእርስዎም ተመሳሳይ ለማሠራት አንዱን ይንኩ።","Des exemples de projets pour de nombreux types d’activité. Touchez-en un pour parler d’un projet similaire.","نماذج مشاريع لأنواع كثيرة من الأعمال. اضغط على أي مشروع لنتحدث عن مشروع مشابه لك."],
+["All","ሁሉም","Tout","الكل"],
+["Business","ንግድ","Entreprise","أعمال"],
+["Shops","ሱቆች","Boutiques","متاجر"],
+["Booking","ቀጠሮ","Réservation","حجز"],
+["Portfolio","ፖርትፎሊዮ","Portfolio","معرض أعمال"],
+["Rental website with an interactive 3D house tour for the diaspora.","ለውጭ ሀገር ኢትዮጵያውያን የ3D የቤት ጉብኝት ያለው የቤት ኪራይ ድር ጣቢያ።","Site de location avec visite 3D interactive de la maison pour la diaspora.","موقع لتأجير المنازل مع جولة ثلاثية الأبعاد تفاعلية للجالية في الخارج."],
+["Online shop with orders by Telegram and cash on delivery.","በቴሌግራም ትዕዛዝ እና በእጅ ክፍያ የሚሠራ ኦንላይን ሱቅ።","Boutique en ligne avec commandes par Telegram et paiement à la livraison.","متجر إلكتروني بطلبات عبر تيليجرام والدفع عند الاستلام."],
+["Appointment booking site that patients can use in minutes.","ታካሚዎች በደቂቃዎች ውስጥ ቀጠሮ የሚይዙበት ድር ጣቢያ።","Site de prise de rendez-vous que les patients utilisent en quelques minutes.","موقع لحجز المواعيد يستخدمه المرضى في دقائق."],
+["Full-screen gallery that makes the photos the star.","ፎቶዎቹን ኮከብ የሚያደርግ ሙሉ ስክሪን ማዕከለ ሥዕል።","Galerie plein écran qui met les photos à l’honneur.","معرض بملء الشاشة تتصدّر فيه الصور."],
+["Rooms, prices, and instant booking for guests from abroad.","ከውጭ ሀገር ለሚመጡ እንግዶች ክፍሎች፣ ዋጋዎችና ፈጣን ቦታ ማስያዝ።","Chambres, tarifs et réservation instantanée pour les clients venus de l’étranger.","غرف وأسعار وحجز فوري للضيوف القادمين من الخارج."],
+["Scan the code, see the menu, order from the table.","ኮዱን ስካን ያድርጉ፣ ምናሌውን ይመልከቱ፣ ከጠረጴዛው ላይ ያዝዙ።","Scannez le code, consultez le menu, commandez depuis la table.","امسح الرمز، شاهد القائمة، واطلب من الطاولة."],
+["News, admissions, and a parents’ portal in one place.","ዜና፣ ምዝገባና የወላጆች መግቢያ በአንድ ቦታ።","Actualités, inscriptions et espace parents au même endroit.","الأخبار والتسجيل وبوابة أولياء الأمور في مكان واحد."],
+["Tell the story, show the impact, and collect donations.","ታሪኩን ይንገሩ፣ ተጽዕኖውን ያሳዩ፣ ልገሳ ይሰብስቡ።","Racontez votre histoire, montrez votre impact et collectez des dons.","احكِ قصتك، أظهر أثرك، واجمع التبرعات."],
+["A calm, trustworthy site that turns visitors into consultations.","ጎብኚዎችን ወደ ምክክር የሚቀይር የተረጋጋና የታመነ ድር ጣቢያ።","Un site sobre et fiable qui transforme les visiteurs en consultations.","موقع هادئ وموثوق يحوّل الزوار إلى استشارات."],
+["Class schedule, trainers, and online memberships.","የክፍል መርሐ ግብር፣ አሠልጣኞችና የኦንላይን አባልነት።","Planning des cours, coachs et abonnements en ligne.","جدول الحصص والمدربون والاشتراكات عبر الإنترنت."],
+["Lookbook-style shop with fast checkout on mobile.","በስልክ ፈጣን ክፍያ ያለው የፋሽን ካታሎግ ዓይነት ሱቅ።","Boutique style lookbook avec paiement rapide sur mobile.","متجر بأسلوب كتالوج الأزياء مع دفع سريع على الجوال."],
+["Search listings with photos, maps, and WhatsApp enquiry.","ከፎቶ፣ ካርታና ዋትስአፕ ጥያቄ ጋር ዝርዝሮችን መፈለግ።","Recherche d’annonces avec photos, cartes et demande par WhatsApp.","بحث في العقارات مع الصور والخرائط والاستفسار عبر واتساب."],
+["What I can build for you","ለእርስዎ ምን መሥራት እችላለሁ","Ce que je peux créer pour vous","ما الذي يمكنني بناؤه لك"],
+["Clear prices, fast delivery, and a site you can be proud of.","ግልጽ ዋጋ፣ ፈጣን አቅርቦት፣ እና የሚኮሩበት ድር ጣቢያ።","Des prix clairs, une livraison rapide et un site dont vous serez fier.","أسعار واضحة، تسليم سريع، وموقع تفتخر به."],
+["Business websites","የንግድ ድር ጣቢያዎች","Sites d’entreprise","مواقع الشركات"],
+["Show your services, location, and contact so customers find you and trust you.","አገልግሎቶችዎን፣ አድራሻዎን እና ማግኛዎን ያሳዩ፤ ደንበኞች ያገኙዎታል፣ ያምኑዎታል።","Présentez vos services, votre adresse et vos contacts pour que vos clients vous trouvent et vous fassent confiance.","اعرض خدماتك وموقعك ووسائل التواصل ليجدك العملاء ويثقوا بك."],
+["Sell your products with simple ordering through Telegram or WhatsApp.","ምርቶችዎን በቴሌግራም ወይም በዋትስአፕ በቀላል ትዕዛዝ ይሽጡ።","Vendez vos produits avec une commande simple via Telegram ou WhatsApp.","بع منتجاتك بطلب بسيط عبر تيليجرام أو واتساب."],
+["Personal portfolios","የግል ፖርትፎሊዮዎች","Portfolios personnels","معارض أعمال شخصية"],
+["A site like this one, so people can see your work and hire you.","እንደዚህ ያለ ድር ጣቢያ፤ ሰዎች ሥራዎን አይተው እንዲቀጥሩዎት።","Un site comme celui-ci, pour que l’on voie votre travail et vous engage.","موقع مثل هذا ليرى الناس أعمالك ويوظفوك."],
+["Booking systems","የቀጠሮ ሥርዓቶች","Systèmes de réservation","أنظمة الحجز"],
+["Let customers book rooms, tables, classes, or appointments online.","ደንበኞች ክፍል፣ ጠረጴዛ፣ ክፍለ ጊዜ ወይም ቀጠሮ በኢንተርኔት እንዲይዙ ያድርጉ።","Laissez vos clients réserver chambres, tables, cours ou rendez-vous en ligne.","دع عملاءك يحجزون الغرف والطاولات والحصص والمواعيد عبر الإنترنت."],
+["Restaurant and QR menus","ሬስቶራንትና QR ምናሌ","Restaurants et menus QR","المطاعم وقوائم QR"],
+["A mobile menu with photos, prices, and easy ordering.","ፎቶ፣ ዋጋና ቀላል ትዕዛዝ ያለው የስልክ ምናሌ።","Un menu mobile avec photos, prix et commande facile.","قائمة للجوال مع الصور والأسعار وطلب سهل."],
+["School and NGO sites","የትምህርት ቤትና የበጎ አድራጎት ድር ጣቢያዎች","Sites d’écoles et d’ONG","مواقع المدارس والمنظمات"],
+["News, programs, events, and donations in one simple place.","ዜና፣ ፕሮግራሞች፣ ዝግጅቶችና ልገሳ በአንድ ቀላል ቦታ።","Actualités, programmes, événements et dons en un seul endroit.","الأخبار والبرامج والفعاليات والتبرعات في مكان واحد بسيط."],
+["Real estate with 3D tours","የቤት ድር ጣቢያ ከ3D ጉብኝት ጋር","Immobilier avec visites 3D","عقارات مع جولات ثلاثية الأبعاد"],
+["Listings and interactive 3D house tours, made for buyers abroad.","ዝርዝሮችና በይነተገናኝ የ3D የቤት ጉብኝቶች፣ ለውጭ ሀገር ገዢዎች የተሠሩ።","Annonces et visites 3D interactives, pensées pour les acheteurs à l’étranger.","إعلانات وجولات ثلاثية الأبعاد تفاعلية، مصممة للمشترين في الخارج."],
+["One focused page to launch a product, event, or offer fast.","ምርት፣ ዝግጅት ወይም ቅናሽ በፍጥነት ለማስተዋወቅ አንድ ትኩረት ያለው ገጽ።","Une page ciblée pour lancer rapidement un produit, un événement ou une offre.","صفحة واحدة مركّزة لإطلاق منتج أو فعالية أو عرض بسرعة."],
+["Logo and branding","ሎጎና ብራንዲንግ","Logo et identité visuelle","الشعار والهوية البصرية"],
+["A memorable logo, colors, and style that match your business.","ከንግድዎ ጋር የሚሄድ የማይረሳ ሎጎ፣ ቀለም እና ዘይቤ።","Un logo, des couleurs et un style mémorables qui correspondent à votre activité.","شعار وألوان وأسلوب لا يُنسى يناسب عملك."],
+["Mobile-first redesign","በስልክ ላይ ያተኮረ ዳግም ዲዛይን","Refonte pensée pour le mobile","إعادة تصميم تبدأ من الجوال"],
+["Give your old website a fresh, fast look that works on every phone.","የድሮ ድር ጣቢያዎን በሁሉም ስልክ የሚሠራ አዲስና ፈጣን መልክ ይስጡት።","Offrez à votre ancien site un look neuf et rapide qui fonctionne sur tous les téléphones.","امنح موقعك القديم مظهراً جديداً وسريعاً يعمل على كل الهواتف."],
+["Speed and SEO","ፍጥነትና SEO","Vitesse et SEO","السرعة وتحسين البحث"],
+["Faster loading and better Google ranking so more people find you.","ፈጣን መጫን እና የተሻለ የጉግል ደረጃ፤ ብዙ ሰዎች እንዲያገኙዎት።","Chargement plus rapide et meilleur classement Google pour que plus de gens vous trouvent.","تحميل أسرع وترتيب أفضل في جوجل ليجدك المزيد من الناس."],
+["Telegram and WhatsApp ordering","የቴሌግራምና ዋትስአፕ ትዕዛዝ","Commandes via Telegram et WhatsApp","الطلبات عبر تيليجرام وواتساب"],
+["Turn chats into orders with ready-made buttons and forms.","ውይይቶችን በተዘጋጁ ቁልፎችና ቅጾች ወደ ትዕዛዝ ይቀይሩ።","Transformez vos discussions en commandes grâce à des boutons et formulaires prêts à l’emploi.","حوّل المحادثات إلى طلبات بأزرار ونماذج جاهزة."],
+["Websites built","የተሠሩ ድር ጣቢያዎች","Sites réalisés","مواقع منجزة"],
+["Happy clients","ደስተኛ ደንበኞች","Clients satisfaits","عملاء سعداء"],
+["Years of experience","ዓመታት ልምድ","Années d’expérience","سنوات الخبرة"],
+["Let’s build yours","የእርስዎን አብረን እንሥራ","Créons le vôtre","لنبنِ موقعك"],
+["Pick the app you use most. I reply fast.","በብዛት የሚጠቀሙበትን መተግበሪያ ይምረጡ። በፍጥነት እመልሳለሁ።","Choisissez l’application que vous utilisez le plus. Je réponds vite.","اختر التطبيق الذي تستخدمه أكثر. أرد بسرعة."],
+["Based in Addis Ababa, Ethiopia","አዲስ አበባ፣ ኢትዮጵያ","Basé à Addis-Abeba, Éthiopie","مقيم في أديس أبابا، إثيوبيا"],
+["Local time (EAT, UTC+3)","የአካባቢ ሰዓት (EAT, UTC+3)","Heure locale (EAT, UTC+3)","التوقيت المحلي (EAT, UTC+3)"],
+["Working with clients in Ethiopia and abroad.","በኢትዮጵያና በውጭ ሀገር ከደንበኞች ጋር እሠራለሁ።","Je travaille avec des clients en Éthiopie et à l’étranger.","أعمل مع عملاء في إثيوبيا وخارجها."],
+["Have an idea? Let’s talk.","ሀሳብ አለዎት? እንነጋገር።","Une idée ? Parlons-en.","لديك فكرة؟ لنتحدث."],
+["Send me a message today and get a free plan for your website.","ዛሬ መልእክት ይላኩልኝ፤ ለድር ጣቢያዎ ነጻ ዕቅድ ያገኛሉ።","Écrivez-moi aujourd’hui et recevez un plan gratuit pour votre site.","راسلني اليوم واحصل على خطة مجانية لموقعك."],
+["WhatsApp me","በዋትስአፕ ያግኙኝ","Écrivez-moi sur WhatsApp","راسلني على واتساب"],
+["Call +251 912 439 030","ይደውሉ +251 912 439 030","Appelez +251 912 439 030","اتصل +251 912 439 030"],
+["© Harmod Tamre · Web designer in Addis Ababa","© ሃርሞድ ታምሬ · የድር ጣቢያ ዲዛይነር በአዲስ አበባ","© Harmod Tamre · Concepteur web à Addis-Abeba","© هارمود تامري · مصمم مواقع في أديس أبابا"]
+],LS=['en','am','fr','ar'],TR={};
+ROWS.forEach(function(r){TR[r[0]]=r});
+var WORDS={en:['customers','clients','orders','trust'],am:['ደንበኞች','ትዕዛዞች','ዕድገት','እምነት'],fr:['clients','commandes','revenus','visiteurs'],ar:['عملاء','طلبات','أرباحاً','ثقة']};
+var tnodes=[],tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode.nodeName;if(p==='SCRIPT'||p==='STYLE'||p==='OPTION')return 2;var s=n.nodeValue.trim();return TR[s]?1:3}});
+var nd;while(nd=tw.nextNode()){var v=nd.nodeValue,k=v.trim();tnodes.push({n:nd,k:k,a:v.slice(0,v.indexOf(k)),b:v.slice(v.indexOf(k)+k.length)})}
+var lang='en',sel=document.getElementById('lang');
+function setLang(l){
+ lang=l;var i=LS.indexOf(l);if(i<0){i=0;lang='en'}
+ tnodes.forEach(function(t){t.n.nodeValue=t.a+(i?TR[t.k][i]:t.k)+t.b});
+ root.lang=lang;root.dir=lang==='ar'?'rtl':'ltr';wi=0;rot.innerHTML='<span>'+WORDS[lang][0]+'</span>';sel.value=lang;
+ try{localStorage.setItem('lang',lang)}catch(e){}
+}
+sel.addEventListener('change',function(){setLang(sel.value)});
+var start='en';
+try{start=localStorage.getItem('lang')||''}catch(e){}
+if(!start){var nl=(navigator.languages&&navigator.languages[0]||navigator.language||'en').slice(0,2).toLowerCase();start=LS.indexOf(nl)>=0?nl:'en'}
+if(start!=='en')setLang(start);
+var sp=document.getElementById('splash');
+if(sp){sp.addEventListener('click',function(){sp.classList.add('out')});setTimeout(function(){sp.classList.add('out')},2300)}
+/* project filter */
+var chips=document.querySelectorAll('.chips button'),cards=document.querySelectorAll('.work');
+chips.forEach(function(b){b.addEventListener('click',function(){
+ chips.forEach(function(x){x.classList.toggle('on',x===b)});
+ cards.forEach(function(c){c.style.display=(b.dataset.c==='all'||c.dataset.cat===b.dataset.c)?'':'none'})})});
+/* Addis clock */
+var ck=document.getElementById('clock');
+function tick(){try{ck.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Africa/Addis_Ababa'}).format(new Date())}catch(e){}}
+tick();setInterval(tick,15000);
+})();
+</script>
+</body>
+</html>
